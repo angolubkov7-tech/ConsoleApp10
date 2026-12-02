@@ -42,10 +42,6 @@ namespace MEdvedev
 
         protected static Random rnd = new Random();
 
-        public override string ToString()
-        {
-            return Name;
-        }
     }
 
     public class BeachGame : Game
